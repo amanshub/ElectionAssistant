@@ -1,0 +1,104 @@
+[
+  {
+    "id": 1,
+    "category": "schedule",
+    "date": "2026-03-15",
+    "en": {
+      "category": "Election Schedule",
+      "title": "General Election Schedule Announced",
+      "description": "The Election Commission of India has announced the schedule for the upcoming General Elections. Voting will be conducted in 7 phases across the country. The Model Code of Conduct is now in effect.",
+      "source": "ECI Press Release No. 2026/1"
+    },
+    "hi": {
+      "category": "चुनाव कार्यक्रम",
+      "title": "आम चुनाव कार्यक्रम घोषित",
+      "description": "भारत के चुनाव आयोग ने आगामी आम चुनावों का कार्यक्रम घोषित किया है। देश भर में 7 चरणों में मतदान होगा। आदर्श आचार संहिता अब लागू हो गई है।",
+      "source": "ECI प्रेस विज्ञप्ति संख्या 2026/1"
+    }
+  },
+  {
+    "id": 2,
+    "category": "voters",
+    "date": "2026-03-20",
+    "en": {
+      "category": "Voter Registration",
+      "title": "Final Electoral Roll Published",
+      "description": "The final electoral roll for all constituencies has been published. Total registered voters: 97.8 crore. Voters can check their names at voters.eci.gov.in or via the Voter Helpline 1950.",
+      "source": "ECI Press Release No. 2026/4"
+    },
+    "hi": {
+      "category": "मतदाता पंजीकरण",
+      "title": "अंतिम मतदाता सूची प्रकाशित",
+      "description": "सभी निर्वाचन क्षेत्रों की अंतिम मतदाता सूची प्रकाशित कर दी गई है। कुल पंजीकृत मतदाता: 97.8 करोड़। मतदाता voters.eci.gov.in या मतदाता हेल्पलाइन 1950 पर अपना नाम जांच सकते हैं।",
+      "source": "ECI प्रेस विज्ञप्ति संख्या 2026/4"
+    }
+  },
+  {
+    "id": 3,
+    "category": "conduct",
+    "date": "2026-03-25",
+    "en": {
+      "category": "Model Code of Conduct",
+      "title": "MCC Violation Advisory Issued",
+      "description": "The Election Commission issues an advisory to all political parties reminding them of Model Code of Conduct provisions. Violations must be reported to the State Chief Electoral Officer or via cVigil app.",
+      "source": "ECI Advisory No. MCC/2026/12"
+    },
+    "hi": {
+      "category": "आदर्श आचार संहिता",
+      "title": "MCC उल्लंघन सलाह जारी",
+      "description": "चुनाव आयोग ने सभी राजनीतिक दलों को आदर्श आचार संहिता प्रावधानों की याद दिलाते हुए सलाह जारी की। उल्लंघन की सूचना मुख्य चुनाव अधिकारी या cVigil ऐप के माध्यम से दी जानी चाहिए।",
+      "source": "ECI सलाह संख्या MCC/2026/12"
+    }
+  },
+  {
+    "id": 4,
+    "category": "technology",
+    "date": "2026-04-01",
+    "en": {
+      "category": "Technology & EVMs",
+      "title": "EVM First Level Checking Complete",
+      "description": "First Level Checking (FLC) of all Electronic Voting Machines has been completed across all states. EVMs certified and ready for deployment. Political party representatives witnessed the process in all districts.",
+      "source": "ECI Technical Division Report 2026"
+    },
+    "hi": {
+      "category": "प्रौद्योगिकी और EVM",
+      "title": "EVM प्रथम स्तरीय जांच पूर्ण",
+      "description": "सभी राज्यों में सभी इलेक्ट्रॉनिक वोटिंग मशीनों की प्रथम स्तरीय जांच (FLC) पूरी हो गई है। EVM प्रमाणित और तैनाती के लिए तैयार हैं। राजनीतिक दलों के प्रतिनिधियों ने सभी जिलों में इस प्रक्रिया को देखा।",
+      "source": "ECI तकनीकी प्रभाग रिपोर्ट 2026"
+    }
+  },
+  {
+    "id": 5,
+    "category": "accessibility",
+    "date": "2026-04-05",
+    "en": {
+      "category": "Voter Accessibility",
+      "title": "Special Measures for Differently-Abled Voters",
+      "description": "The ECI announces special measures for voters with disabilities: wheelchair access at all booths, Braille ballot slips, home voting option for 85+ age and 40%+ disability voters (Postal Ballot), and priority queuing.",
+      "source": "ECI Accessibility Circular 2026/8"
+    },
+    "hi": {
+      "category": "मतदाता सुलभता",
+      "title": "दिव्यांग मतदाताओं के लिए विशेष व्यवस्था",
+      "description": "ECI ने दिव्यांग मतदाताओं के लिए विशेष व्यवस्था की घोषणा की: सभी बूथों पर व्हीलचेयर पहुंच, ब्रेल मतपत्र, 85+ आयु और 40%+ दिव्यांगता वाले मतदाताओं के लिए घर से मतदान विकल्प (डाक मतपत्र), और प्राथमिकता कतार।",
+      "source": "ECI सुलभता परिपत्र 2026/8"
+    }
+  },
+  {
+    "id": 6,
+    "category": "results",
+    "date": "2026-04-10",
+    "en": {
+      "category": "Results Process",
+      "title": "Counting Day Arrangements Finalized",
+      "description": "The ECI has finalized counting arrangements for all constituencies. Strong rooms will be unsealed on counting day under multi-layer security. Results will be updated in real-time on results.eci.gov.in.",
+      "source": "ECI Counting Circular No. 2026/15"
+    },
+    "hi": {
+      "category": "परिणाम प्रक्रिया",
+      "title": "मतगणना दिवस की व्यवस्था अंतिम रूप दी गई",
+      "description": "ECI ने सभी निर्वाचन क्षेत्रों के लिए मतगणना व्यवस्था को अंतिम रूप दिया है। मतगणना के दिन बहु-स्तरीय सुरक्षा में स्ट्रॉन्ग रूम खोले जाएंगे। परिणाम results.eci.gov.in पर रीयल-टाइम में अपडेट किए जाएंगे।",
+      "source": "ECI मतगणना परिपत्र संख्या 2026/15"
+    }
+  }
+]

@@ -1,0 +1,82 @@
+{
+  "nav": {
+    "home": "Home",
+    "timeline": "Timeline",
+    "checklist": "Voter Checklist",
+    "news": "News",
+    "updates": "Official Updates",
+    "title": "Election Assistant",
+    "subtitle": "Your Guide to Indian Democracy"
+  },
+  "home": {
+    "hero_title": "Your Complete",
+    "hero_highlight": "Election Guide",
+    "hero_description": "Everything you need to know about voting in India — from registration to results.",
+    "stat_phases": "Election Phases",
+    "stat_voters": "Crore Voters",
+    "stat_booths": "Lakh Booths",
+    "quick_timeline": "View Timeline",
+    "quick_checklist": "Voter Checklist",
+    "quick_news": "Latest News",
+    "quick_updates": "Official Updates",
+    "chat_title": "Ask the Election Assistant",
+    "chat_description": "Have a question about voting, ECI, or the election process? Ask here."
+  },
+  "chat": {
+    "placeholder": "Ask about elections, voting, ECI...",
+    "send": "Send",
+    "thinking": "Thinking...",
+    "welcome": "Hello! I am your Election Assistant. Ask me anything about Indian elections, the voting process, or your rights as a voter.",
+    "error": "Sorry, I could not connect. Please try again."
+  },
+  "timeline": {
+    "title": "Election Process",
+    "subtitle": "How Indian elections happen — from announcement to government formation",
+    "completed": "Completed",
+    "active": "In Progress",
+    "upcoming": "Upcoming"
+  },
+  "checklist": {
+    "title": "Voter Checklist",
+    "subtitle": "Follow these steps to be fully prepared on voting day",
+    "progress": "Your Progress",
+    "of": "of",
+    "steps_done": "steps completed",
+    "reset": "Reset Checklist",
+    "official_link": "Official Link"
+  },
+  "news": {
+    "title": "Election News",
+    "subtitle": "Latest news and updates from across India",
+    "loading": "Loading news...",
+    "error": "Could not load news. Showing recent articles.",
+    "read_more": "Read More",
+    "live_badge": "Live",
+    "mock_badge": "Sample Articles",
+    "time_ago": "ago",
+    "source": "Source"
+  },
+  "updates": {
+    "title": "Official Updates",
+    "subtitle": "Press releases and circulars from the Election Commission of India",
+    "disclaimer": "Sample data for demonstration purposes. Not actual ECI press releases.",
+    "read_more": "Read More"
+  },
+  "language": {
+    "toggle": "हिंदी",
+    "current": "EN"
+  },
+  "footer": {
+    "text": "Election Assistant — Built for Indian voters",
+    "disclaimer": "This is a prototype. For official information, visit eci.gov.in",
+    "eci_link": "Election Commission of India"
+  },
+  "categories": {
+    "schedule": "Election Schedule",
+    "voters": "Voter Registration",
+    "conduct": "Model Code of Conduct",
+    "technology": "Technology & EVMs",
+    "accessibility": "Voter Accessibility",
+    "results": "Results Process"
+  }
+}

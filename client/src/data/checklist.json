@@ -1,0 +1,106 @@
+[
+  {
+    "id": 1,
+    "icon": "✅",
+    "link": "https://voters.eci.gov.in",
+    "en": {
+      "title": "Check Voter Registration",
+      "description": "Verify your name is on the electoral roll. Visit voters.eci.gov.in or call 1950 (Voter Helpline). If not registered, apply via Form 6 online."
+    },
+    "hi": {
+      "title": "मतदाता पंजीकरण जांचें",
+      "description": "सुनिश्चित करें कि आपका नाम मतदाता सूची में है। voters.eci.gov.in पर जाएं या 1950 (मतदाता हेल्पलाइन) पर कॉल करें। पंजीकृत न हों तो ऑनलाइन फॉर्म 6 के माध्यम से आवेदन करें।"
+    }
+  },
+  {
+    "id": 2,
+    "icon": "🪪",
+    "link": "https://nvsp.in",
+    "en": {
+      "title": "Get Your Voter ID (EPIC Card)",
+      "description": "Collect your EPIC (Electors Photo Identity Card) from your local BLO (Booth Level Officer) or download the e-EPIC from the Voter Portal. Aadhaar card is also accepted as ID at polling booths."
+    },
+    "hi": {
+      "title": "मतदाता पहचान पत्र (EPIC) प्राप्त करें",
+      "description": "अपने स्थानीय BLO (बूथ स्तरीय अधिकारी) से EPIC (मतदाता फोटो पहचान पत्र) प्राप्त करें या मतदाता पोर्टल से e-EPIC डाउनलोड करें। आधार कार्ड भी मतदान केंद्र पर स्वीकार किया जाता है।"
+    }
+  },
+  {
+    "id": 3,
+    "icon": "📍",
+    "link": "https://voters.eci.gov.in/polling-station",
+    "en": {
+      "title": "Find Your Polling Booth",
+      "description": "Locate your designated polling booth via voters.eci.gov.in or the Voter Helpline App. Your booth number is also printed on the Voter Slip distributed by the BLO before election day."
+    },
+    "hi": {
+      "title": "अपना मतदान केंद्र खोजें",
+      "description": "voters.eci.gov.in या मतदाता हेल्पलाइन ऐप के माध्यम से अपना मतदान केंद्र खोजें। आपका बूथ नंबर चुनाव से पहले BLO द्वारा वितरित मतदाता पर्ची पर भी छपा होता है।"
+    }
+  },
+  {
+    "id": 4,
+    "icon": "🔎",
+    "link": "https://myneta.info",
+    "en": {
+      "title": "Know Your Candidates",
+      "description": "Research the candidates contesting from your constituency. Visit myneta.info to view their declared assets, liabilities, criminal cases (if any), and educational background before making your decision."
+    },
+    "hi": {
+      "title": "अपने उम्मीदवारों को जानें",
+      "description": "अपने निर्वाचन क्षेत्र से चुनाव लड़ने वाले उम्मीदवारों के बारे में जानकारी प्राप्त करें। myneta.info पर उनकी घोषित संपत्ति, देनदारियां, आपराधिक मामले और शैक्षिक पृष्ठभूमि देखें।"
+    }
+  },
+  {
+    "id": 5,
+    "icon": "🗓️",
+    "link": "https://eci.gov.in",
+    "en": {
+      "title": "Know Your Polling Date & Time",
+      "description": "Check the specific polling date for your constituency (elections may be multi-phase). Polling is typically from 7 AM to 6 PM. Employers are legally required to give paid leave on polling day."
+    },
+    "hi": {
+      "title": "मतदान तिथि और समय जानें",
+      "description": "अपने निर्वाचन क्षेत्र की मतदान तिथि जांचें (चुनाव बहु-चरणीय हो सकते हैं)। मतदान आमतौर पर सुबह 7 बजे से शाम 6 बजे तक होता है। नियोक्ता मतदान दिवस पर सवेतन अवकाश देने के लिए कानूनी रूप से बाध्य हैं।"
+    }
+  },
+  {
+    "id": 6,
+    "icon": "🎒",
+    "link": null,
+    "en": {
+      "title": "Prepare What to Carry on Voting Day",
+      "description": "Bring one valid photo ID: EPIC (Voter ID), Aadhaar card, Passport, Driving Licence, MNREGA card, PAN card, or any government-issued ID with photo. Carry your Voter Slip if available. Do not bring mobile phones inside the voting booth."
+    },
+    "hi": {
+      "title": "मतदान दिवस पर क्या लेकर जाएं",
+      "description": "एक वैध फोटो पहचान पत्र लाएं: EPIC (मतदाता पहचान पत्र), आधार कार्ड, पासपोर्ट, ड्राइविंग लाइसेंस, मनरेगा कार्ड, पैन कार्ड, या किसी भी सरकारी फोटो पहचान पत्र। मतदाता पर्ची भी लाएं। मतदान केंद्र के अंदर मोबाइल फोन न ले जाएं।"
+    }
+  },
+  {
+    "id": 7,
+    "icon": "🗳️",
+    "link": null,
+    "en": {
+      "title": "Cast Your Vote Correctly",
+      "description": "At the polling booth, show your ID, get your finger inked, and collect the ballot slip. Press the button next to your chosen candidate on the EVM. A VVPAT slip will appear for 7 seconds — verify that it shows your candidate's name and symbol."
+    },
+    "hi": {
+      "title": "सही तरीके से मत डालें",
+      "description": "मतदान केंद्र पर अपना पहचान पत्र दिखाएं, उंगली पर स्याही लगवाएं और पर्ची प्राप्त करें। EVM पर अपने चुने हुए उम्मीदवार के बटन को दबाएं। VVPAT पर्ची 7 सेकंड के लिए दिखाई देगी — सत्यापित करें कि उस पर आपके उम्मीदवार का नाम और चुनाव चिह्न हो।"
+    }
+  },
+  {
+    "id": 8,
+    "icon": "📞",
+    "link": "tel:1950",
+    "en": {
+      "title": "Report Issues — Helpline 1950",
+      "description": "If you face any problem at the polling booth (intimidation, denial of vote, technical issues), immediately call the Election Commission Voter Helpline at 1950 or use the cVigil app to report violations with photo or video evidence."
+    },
+    "hi": {
+      "title": "समस्या की रिपोर्ट करें — हेल्पलाइन 1950",
+      "description": "यदि मतदान केंद्र पर कोई समस्या आए (धमकी, मत से वंचित, तकनीकी खराबी), तो तुरंत 1950 पर चुनाव आयोग की मतदाता हेल्पलाइन पर कॉल करें या फोटो/वीडियो साक्ष्य के साथ cVigil ऐप पर रिपोर्ट करें।"
+    }
+  }
+]
