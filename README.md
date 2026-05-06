@@ -1,5 +1,7 @@
 ﻿# Election Assistant
 
+ Google Cloud Run URL - https://election-assistant-93474484106.asia-south1.run.app
+
 A full-stack election guide prototype that helps users understand the Indian election process, timelines, voter checklist steps, official-style updates, and election news in English and Hindi.
 
 ## Features
