@@ -1,68 +1,96 @@
-﻿# Election Assistant
+# Election Assistant
 
- Google Cloud Run URL - https://election-assistant-93474484106.asia-south1.run.app
+> Bilingual AI assistant that helps Indian voters navigate the election process — covering timelines, voter checklists, live news, and official updates in English and Hindi.
 
-A full-stack election guide prototype that helps users understand the Indian election process, timelines, voter checklist steps, official-style updates, and election news in English and Hindi.
+**Deployed on Google Cloud Run** · Built with React, Node.js, Gemini API, Docker
+
+---
 
 ## Features
 
-- Interactive election chat assistant powered through a secure backend route
-- English/Hindi language toggle
-- Election process timeline
-- Voter readiness checklist with saved progress
-- News section with live GNews API support and mock fallback
-- Official updates section using clearly labelled demo data
-- React frontend served by Express in production
-- Dockerized for Google Cloud Run deployment
+- **AI Chat Assistant** — Conversational guide for election-related queries, powered via a secure backend route
+- **English / Hindi toggle** — Full bilingual support across the interface
+- **Election Timeline** — Step-by-step breakdown of the Indian election process
+- **Voter Readiness Checklist** — Interactive checklist with saved progress
+- **Live News** — GNews API integration with mock fallback for offline use
+- **Official Updates** — Clearly labelled demo data styled as official announcements
+- **Single-service deployment** — React frontend served by Express in production
+
+---
 
 ## Tech Stack
 
-- Frontend: React + Vite
-- Backend: Node.js + Express
-- APIs: Gemini API, GNews API
-- Deployment: Docker + Google Cloud Run
+| Layer | Technology |
+|---|---|
+| Frontend | React 18, Vite |
+| Backend | Node.js, Express |
+| AI | Google Gemini API |
+| News | GNews API |
+| Deployment | Docker, Google Cloud Run |
+
+---
 
 ## Project Structure
 
-```txt
-client/      React + Vite frontend
-server/      Express backend API
-Dockerfile   Production container for Cloud Run
-DEPLOYMENT.md Deployment guide
 ```
+ElectionAssistant/
+├── client/           # React + Vite frontend
+├── server/           # Express backend API
+├── Dockerfile        # Production container for Cloud Run
+├── DEPLOYMENT.md     # Step-by-step deployment guide
+└── .env.example      # Environment variable template
+```
+
+---
+
+## Local Setup
+
+### Prerequisites
+
+- Node.js v18+
+- Gemini API key ([get one here](https://aistudio.google.com/))
+- GNews API key ([get one here](https://gnews.io/))
+
+### Steps
+
+```bash
+# 1. Clone the repo
+git clone https://github.com/amanshub/ElectionAssistant.git
+cd ElectionAssistant
+
+# 2. Install dependencies
+npm install
+cd server && npm install
+cd ../client && npm install
+cd ..
+
+# 3. Set up environment variables
+cp .env.example .env
+# Fill in your keys in .env
+
+# 4. Start development servers
+npm run dev
+```
+
+- Frontend: `http://localhost:5173`
+- Backend: `http://localhost:3001`
+
+---
 
 ## Environment Variables
 
-Create a `.env` file in the project root using `.env.example` as a template:
+Create a `.env` file in the project root (use `.env.example` as a template):
 
-```txt
+```env
 GEMINI_API_KEY=your_gemini_api_key
 GNEWS_API_KEY=your_gnews_api_key
 PORT=3001
 NODE_ENV=development
 ```
 
-Do not commit `.env` to GitHub.
+Never commit `.env` to version control.
 
-## Local Development
-
-Install dependencies:
-
-```bash
-cd server && npm install
-cd ../client && npm install
-cd ..
-npm install
-```
-
-Run the app locally:
-
-```bash
-npm run dev
-```
-
-Frontend: `http://localhost:5173`
-Backend: `http://localhost:3001`
+---
 
 ## Production Build
 
@@ -71,12 +99,16 @@ npm run build
 npm start
 ```
 
-In production, Express serves the built React app and API routes from the same service.
+In production, Express serves the built React app and all API routes from a single service.
 
-## Cloud Run Deployment
+---
 
-See `DEPLOYMENT.md` for the full deployment steps.
+## Docker & Cloud Run Deployment
+
+See [`DEPLOYMENT.md`](./DEPLOYMENT.md) for the full step-by-step guide.
+
+---
 
 ## Disclaimer
 
-This is a prototype for educational/demo purposes. Official election information should be verified from the Election Commission of India and other official government sources.
+This is a prototype built for educational and demo purposes. Always verify official election information through the [Election Commission of India](https://eci.gov.in/) and other authoritative government sources.
